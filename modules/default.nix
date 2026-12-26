@@ -16,6 +16,7 @@ in
     ./downloadarr
     ./flaresolverr.nix
     ./globals.nix
+    ./holyarrs.nix
     ./jellyfin
     ./lidarr
     ./maintainerr
